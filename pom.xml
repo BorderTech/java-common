@@ -6,7 +6,7 @@
 
 	<groupId>com.github.bordertech.common</groupId>
 	<artifactId>bordertech-parent</artifactId>
-	<version>1.0.26-SNAPSHOT</version>
+	<version>1.0.27-SNAPSHOT</version>
 
 	<packaging>pom</packaging>
 
@@ -193,8 +193,6 @@
 						</goals>
 						<configuration>
 							<outputFormat>json</outputFormat>
-							<!-- Generates only the combined aggregate SBOM at the root module -->
-							<outputReactorProjects>false</outputReactorProjects>
 						</configuration>
 					</execution>
 				</executions>
