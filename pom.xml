@@ -193,8 +193,6 @@
 						</goals>
 						<configuration>
 							<outputFormat>json</outputFormat>
-							<!-- Generates only the combined aggregate SBOM at the root module -->
-							<outputReactorProjects>false</outputReactorProjects>
 						</configuration>
 					</execution>
 				</executions>
