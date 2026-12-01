@@ -2,8 +2,11 @@
 
 ## Release in-progress
 
-* Update release tag format to vX.X.X.
-* Added cyclonedx-maven-plugin to bordertech-parent to generate SBOMs.
+## 1.0.25
+* Updated release tag format to vX.X.X
+* Added cyclonedx-maven-plugin to bordertech-parent to generate SBOMs
+* Added generate SBOM on release github action
+* Updated build CI to handle JDK8, JDK17, SBOMs and vulnerability scanning
 
 ## 1.0.24
 * Configure OWASP dependency-check-maven plugin to use the NVD JSON 2.0 Data Feed to avoid the null API key bug introduced in version 13.0.0.
