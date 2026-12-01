@@ -1,6 +1,7 @@
 # Change log
 
 ## Release in-progress
+* Update bordertech-parent to only generate the aggregated JSON SBOM
 
 ## 1.0.25
 * Updated release tag format to vX.X.X
