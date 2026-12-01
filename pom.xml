@@ -179,6 +179,22 @@
 
 		<plugins>
 
+			<!-- Generate aggregated SBOMs (ie target/bom.json and target/bom.xml) -->
+			<plugin>
+				<groupId>org.cyclonedx</groupId>
+				<artifactId>cyclonedx-maven-plugin</artifactId>
+				<version>2.9.3</version>
+				<executions>
+					<execution>
+						<id>generate-sbom</id>
+						<phase>package</phase>
+						<goals>
+							<goal>makeAggregateBom</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+
 			<!-- Compile the java source. -->
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
