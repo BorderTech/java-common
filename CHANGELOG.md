@@ -1,6 +1,8 @@
 # Change log
 
 ## Release in-progress
+
+## 1.0.26
 * Update bordertech-parent to only generate the aggregated JSON SBOM
 
 ## 1.0.25
