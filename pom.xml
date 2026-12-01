@@ -16,6 +16,8 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<!-- Default release profile -->
 		<releaseProfiles>central-release</releaseProfiles>
+		<!-- Override default release tag format -->
+		<tagNameFormat>v@{project.version}</tagNameFormat>
 	</properties>
 
 	<!--
