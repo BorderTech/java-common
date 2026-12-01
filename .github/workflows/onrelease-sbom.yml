@@ -31,7 +31,6 @@ jobs:
       run: >
         mvn -B -U package
         -DskipTests=true
-        -DoutputFormat=json
         -DoutputName="${REPO_NAME}-${TAG_NAME}.cdx"
 
     - name: Upload SBOM to GitHub Release

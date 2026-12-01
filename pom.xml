@@ -179,7 +179,7 @@
 
 		<plugins>
 
-			<!-- Generate aggregated SBOMs (ie target/bom.json and target/bom.xml) -->
+			<!-- Generate aggregated JSON SBOM (target/bom.json) -->
 			<plugin>
 				<groupId>org.cyclonedx</groupId>
 				<artifactId>cyclonedx-maven-plugin</artifactId>
@@ -191,6 +191,11 @@
 						<goals>
 							<goal>makeAggregateBom</goal>
 						</goals>
+						<configuration>
+							<outputFormat>json</outputFormat>
+							<!-- Generates only the combined aggregate SBOM at the root module -->
+							<outputReactorProjects>false</outputReactorProjects>
+						</configuration>
 					</execution>
 				</executions>
 			</plugin>
@@ -246,8 +251,8 @@
 			Read here: https://github.com/BorderTech/wcomponents/wiki/Releasing
 			-->
 			<id>central-release</id>
-			<build>
 
+			<build>
 				<plugins>
 
 					<!-- Javadoc files must be included for Maven Central -->

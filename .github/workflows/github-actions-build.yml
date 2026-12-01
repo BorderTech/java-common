@@ -35,14 +35,12 @@ jobs:
     - name: Build Test and Verify for JDK17
       run: mvn -B -U clean verify
 
-    # Upload SBOMs
-    - name: Upload SBOMs as GitHub Artifact
+    # Upload SBOM
+    - name: Upload SBOM as GitHub Artifact
       uses: actions/upload-artifact@v7
       with:
         name: ${{ github.event.repository.name }}-sbom-${{ github.run_number }}
-        path: |
-          target/bom.json
-          target/bom.xml
+        path: target/bom.json
         overwrite: true
         retention-days: 7
 
